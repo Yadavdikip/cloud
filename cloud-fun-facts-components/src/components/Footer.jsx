@@ -1,0 +1,2 @@
+import { Cloud, Github } from 'lucide-react';
+export default function Footer(){return <footer className="footer"><a className="brand footer-brand" href="#top"><span className="brand-mark"><Cloud size={18}/></span>cloud<span className="brand-accent">fun</span></a><span>Built for cloud-curious minds. <span className="footer-heart">♥</span></span><span className="footer-tech"><Github size={15}/> React demo</span></footer>}

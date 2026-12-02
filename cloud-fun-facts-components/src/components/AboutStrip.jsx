@@ -1,0 +1,2 @@
+import { Zap } from 'lucide-react';
+export default function AboutStrip(){return <section className="about-strip" id="about"><div className="about-icon"><Zap size={23}/></div><div><h3>A little learning, every click.</h3><p>This demo is built with React. Later, we’ll connect AWS Lambda, API Gateway, DynamoDB and Amazon Bedrock.</p></div><span className="build-badge">DEMO · FRONTEND ONLY</span></section>}

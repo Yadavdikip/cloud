@@ -1,0 +1,39 @@
+{
+  "facts": [
+    {
+      "id": 1,
+      "category": "AWS",
+      "emoji": "☁️",
+      "fact": "Amazon S3 stores data as objects inside buckets.",
+      "funny": "S3 is like a giant cloud warehouse for your files!"
+    },
+    {
+      "id": 2,
+      "category": "Networking",
+      "emoji": "🌐",
+      "fact": "DNS translates domain names into IP addresses.",
+      "funny": "DNS is the internet's phonebook!"
+    },
+    {
+      "id": 3,
+      "category": "Cloud",
+      "emoji": "🚀",
+      "fact": "Cloud computing provides resources on demand.",
+      "funny": "It's like renting computers whenever you need them!"
+    },
+    {
+      "id": 4,
+      "category": "AWS",
+      "emoji": "⚡",
+      "fact": "AWS Lambda runs code without managing servers.",
+      "funny": "Lambda works when needed and sleeps when there's no work!"
+    },
+    {
+      "id": 5,
+      "category": "Security",
+      "emoji": "🔐",
+      "fact": "IAM controls access to AWS resources.",
+      "funny": "IAM is the security guard of your cloud!"
+    }
+  ]
+}
